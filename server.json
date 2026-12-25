@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.keeponapp/keepon",
+  "title": "Keepon",
+  "description": "Israeli store clubs, cards, gift vouchers, product prices and public influencer codes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://keeponapp.com/mcp",
+  "remotes": [{ "type": "streamable-http", "url": "https://mcp.keeponapp.com/mcp" }]
+}
